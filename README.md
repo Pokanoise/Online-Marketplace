@@ -56,11 +56,12 @@ Built by Isaiah Thomas, Adrian Hernandez, and Mark Loffman.
 
 Isaiah Thomas:
 
-- `Marketplace/Store`: product, cart, and inventory and stock code in C#
-- `Marketplace/Services`: the WCF product service
-- `Marketplace/Pages/Member Page`: the storefront page
-- `Marketplace/Pages/Staff Page`: the staff dashboard
-- Image captcha for account creation
+- Store code: product, cart, and inventory and stock classes in C#
+- ProductService: WCF service for totals with tax, member discount, inventory checks, shipping cost, and price lookup
+- Member page: storefront with catalog, search and category filter, session cart, checkout summary, and order placement
+- Staff page: inventory dashboard with stock levels, low-stock alerts, and revenue, shipping, and discount calculator testers
+- Image captcha: custom user control that generates the captcha image and validates the entered code on registration
+- Cookie authentication: sign in cookie storing username and role, guarding the member and staff pages, with logout clearing it
 
 Adrian Hernandez:
 
@@ -73,7 +74,6 @@ Adrian Hernandez:
 Mark Loffman:
 
 - Member registration page: sign up with password strength checking, image captcha verification, and hashed password storage
-- Staff page: inventory dashboard with stock alerts, revenue calculator, and shipping calculator
 - Word count service: counts word frequency in feedback text and returns the sorted counts
 - Global.asax event handlers: application start time, session and request counters, word count call counter, and member profile count
 
