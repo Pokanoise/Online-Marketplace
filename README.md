@@ -64,11 +64,18 @@ Isaiah Thomas:
 
 Adrian Hernandez:
 
-- Password strength service
+- Password strength service: evaluates password strength by length, diversity, and character categories, returning a rating
+- PasswordSecurity library: SHA-256 password hashing and verification
+- Login page: member and staff sign in with role selection, validated against the XML account files
+- XML credential storage for member and staff accounts, with passwords stored as SHA-256 hashes
+- Change password page: verifies the current password, enforces the strength rules, and updates the stored hash
 
 Mark Loffman:
 
-- Word count service
+- Member registration page: sign up with password strength checking, image captcha verification, and hashed password storage
+- Staff page: inventory dashboard with stock alerts, revenue calculator, and shipping calculator
+- Word count service: counts word frequency in feedback text and returns the sorted counts
+- Global.asax event handlers: application start time, session and request counters, word count call counter, and member profile count
 
 Everything else, including the main page, was collaboration among all three of us.
 
